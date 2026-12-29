@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" width="100%" alt="Ellen Joe Banner" />
+  <img src="./ellen.gif" width="100%" alt="Ellen Joe Banner" />
 </p>
 
 # Hey, I'm `@keiwxsh` | Not Lukai
