@@ -7,7 +7,7 @@
 Just messing around with my Android & stuff.
 
 ### Disclaimer
-Most repos here are **cloned** instead of forked just to keep my workspace neat. Everything here is strictly for **personal use only** and not intended for public distribution. 
+Most repos here are not owned by me, and i **cloned** instead of forked just to keep my workspace neat. Everything here is strictly for **personal use only** and not intended for public distribution. 
 
 All credits and original code belong strictly to their respective original authors. If you're an original author and want a repo credited differently or taken down, just open an issue or hit me up on Telegram:
 
