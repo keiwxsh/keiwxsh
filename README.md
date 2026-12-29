@@ -1,6 +1,10 @@
-# Hey, I'm `@keiwxsh`
+<p align="center">
+  <img src="./banner.gif" width="100%" alt="Ellen Joe Banner" />
+</p>
 
-Just messing around with Android.
+# Hey, I'm `@keiwxsh` | Not Lukai
+
+Just messing around with my Android & stuff.
 
 ### Disclaimer
 Most repos here are **cloned** instead of forked just to keep my workspace neat. Everything here is strictly for **personal use only** and not intended for public distribution. 
@@ -12,6 +16,6 @@ All credits and original code belong strictly to their respective original autho
 ---
 
 ### Stats
-![keiwxsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=keiwxsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![keiwxsh's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=keiwxsh&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=keiwxsh&theme=tokyonight&hide_border=true)
